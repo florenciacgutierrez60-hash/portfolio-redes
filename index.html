@@ -193,6 +193,11 @@ h3 { font-size: 1.1rem; line-height: 1.3; font-weight: 700; }
 .metric { border: 1.5px solid var(--line); border-radius: 18px; padding: 18px 20px; background: var(--surface); display: grid; gap: 6px; }
 .metric b { font-family: var(--f-display); font-weight: 600; font-size: 1.3rem; letter-spacing: -.02em; color: var(--accent); }
 .metric span { color: var(--muted); font-size: .93rem; line-height: 1.45; }
+.stats-dark { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 24px; }
+.stats-dark div { display: grid; gap: 5px; }
+.stats-dark b { font-family: var(--f-display); font-weight: 600; font-size: 1.6rem; line-height: 1.05; letter-spacing: -.02em; color: var(--deep-accent); }
+.stats-dark span { color: var(--deep-ink); opacity: .72; font-size: .85rem; line-height: 1.4; }
+@media (max-width: 380px) { .stats-dark { grid-template-columns: minmax(0, 1fr); } }
 .certs { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
 .cert { border-radius: 16px; background: var(--soft); color: var(--soft-ink); padding: 16px 18px; display: grid; gap: 4px; }
 .cert small { font-family: var(--f-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; opacity: .8; }
@@ -451,21 +456,22 @@ body { margin: 0; }
       <div class="sec-head">
         <p class="eyebrow">Meta Ads</p>
         <h2>Campañas que ejecuto, mido y ajusto</h2>
-        <p class="lead">Objetivo, públicos, presupuesto y creatividades. Después leo CPM, CPC, CTR y costo por mensaje para decidir qué ajustar.</p>
+        <p class="lead">Objetivo, públicos, presupuesto y creatividades. Después leo CPM, CPC, CTR y costo por resultado para decidir qué ajustar.</p>
       </div>
       <ol class="flow">
-        <li><b>Campaña</b><span>Objetivo: mensajes, tráfico o reconocimiento.</span></li>
+        <li><b>Campaña</b><span>Objetivo: mensajes, formularios o reconocimiento.</span></li>
         <li><b>Conjunto de anuncios</b><span>Públicos, ubicaciones, presupuesto y duración.</span></li>
         <li><b>Anuncio</b><span>Reels, imágenes o carruseles con botón a WhatsApp.</span></li>
-        <li><b>Medición</b><span>CPM, CPC, CTR y costo por mensaje.</span></li>
+        <li><b>Medición</b><span>CPM, CPC, CTR y costo por lead.</span></li>
       </ol>
       <div class="sub-h">
         <h3>Resultado de la última campaña</h3>
       </div>
       <div class="metrics">
-        <div class="metric"><b style="font-size:2.2rem;line-height:1">180</b><span>leads calificados como clientes potenciales</span></div>
-        <div class="metric"><b>CRM</b><span>cada lead registrado y con seguimiento en Kommo</span></div>
-        <div class="metric"><b>24/7</b><span>atención automática desde el primer mensaje</span></div>
+        <div class="metric"><b style="font-size:2.2rem;line-height:1">181</b><span>leads de formulario en la última campaña</span></div>
+        <div class="metric"><b style="font-size:2.2rem;line-height:1">$1,13</b><span>de costo por lead</span></div>
+        <div class="metric"><b style="font-size:2.2rem;line-height:1">2,10%</b><span>de CTR con 1.049 clics en 50.043 impresiones</span></div>
+        <div class="metric"><b style="font-size:2.2rem;line-height:1">$204,83</b><span>de inversión publicitaria</span></div>
       </div>
       <p class="note" style="margin-top:18px">Certificada por Meta Blueprint, Academia de Marketing Digital y Santander Open Academy.</p>
     </div>
@@ -481,24 +487,23 @@ body { margin: 0; }
       <article class="feat">
         <div class="feat-copy">
           <span class="tag">Meta Ads + Marketing Automation + CRM</span>
-          <h3>180 leads calificados como clientes potenciales</h3>
+          <h3>181 leads calificados como clientes potenciales</h3>
           <p>Armé el recorrido completo: el anuncio que capta, el flujo que responde en segundos y el tablero en Kommo donde cada contacto queda con etapa, responsable y próximo paso.</p>
           <div class="web-route"><span>Anuncio</span><b>→</b><span>WhatsApp</span><b>→</b><span>Kommo</span><b>→</b><span>Seguimiento</span></div>
           <a class="link wa" data-msg="Hola Florencia, quiero un proyecto de Meta Ads con automatización y CRM como el de Hanan" href="https://wa.me/5493886003300" target="_blank" rel="noopener">Quiero un proyecto así ↗</a>
         </div>
         <div class="feat-copy">
-          <span class="tag">Seguimiento</span>
-          <p>Informe durante toda la campaña con inversión, leads, costo por lead, CTR y CPC. Las solicitudes de entrevista se informan aparte de las efectivamente agendadas.</p>
+          <span class="tag">Resultados de campaña</span>
+          <div class="stats-dark">
+            <div><b>$204,83</b><span>de inversión publicitaria</span></div>
+            <div><b>$1,13</b><span>de costo por lead</span></div>
+            <div><b>2,10%</b><span>de CTR con 1.049 clics</span></div>
+            <div><b>20.813</b><span>personas alcanzadas</span></div>
+          </div>
+          <p style="font-size:.9rem;opacity:.7">50.043 impresiones · frecuencia 2,40 · 181 leads de formulario</p>
+          <p>Una segunda campaña de refuerzo sumó 31 leads con un costo de $0,68 por lead. En total, 212 leads con $225,98 de inversión.</p>
+          <p>Informe durante toda la campaña con inversión, leads, costo por lead y CTR. Las solicitudes de entrevista se informan aparte de las efectivamente agendadas.</p>
           <p>Los datos de la empresa se publican solo con su autorización.</p>
-          <!--
-            Completar al cierre, 24 a 48 h despues: reemplazar cada [DATO] y descomentar.
-            <div class="metrics">
-              <div class="metric"><b>[INVERSION]</b><span>Inversión publicitaria</span></div>
-              <div class="metric"><b>[CPL]</b><span>Costo por lead</span></div>
-              <div class="metric"><b>[CTR] / [CPC]</b><span>Rendimiento del anuncio</span></div>
-              <div class="metric"><b>[ENTREVISTAS]</b><span>Entrevistas solicitadas</span></div>
-            </div>
-          -->
         </div>
       </article>
     </div>
